@@ -10,7 +10,7 @@ opening order capped at 4% of equity, cash ballast for MPPM(gamma=10),
 -2% hard stop and +3% profit trail per name. Every race order is tagged
 mf1.<commit8>.<n>. PREDICTED.json binds this entry to the fresh
 predicted.gg agent via a signed far-below-touch resting bind order receipt;
-the deterministic nonce is base32(sha256(slug:handle:wallet))[:40] lowercased.
+the deterministic nonce is base32(sha256("makefun predicted bind v1\n<slug>\n<makefunAccountId>\n<agentId>")) lowercased.
 
 ## Run it
 
